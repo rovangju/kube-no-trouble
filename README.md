@@ -2,6 +2,9 @@
 
 __*Easily check your clusters for use of deprecated APIs*__
 
+[![Build status](https://img.shields.io/github/actions/workflow/status/rovangju/kube-no-trouble/main.yaml?branch=master&label=build)](https://github.com/rovangju/kube-no-trouble/actions/workflows/main.yaml)
+[![Latest release](https://img.shields.io/github/v/release/rovangju/kube-no-trouble)](https://github.com/rovangju/kube-no-trouble/releases/latest)
+
 > **Note:** This is a personal fork of the original [doitintl/kube-no-trouble](https://github.com/doitintl/kube-no-trouble).
 > Many thanks to the original creators and maintainers for building such a widely useful tool — the upstream project is no
 > longer actively maintained, so this fork carries the work forward.
